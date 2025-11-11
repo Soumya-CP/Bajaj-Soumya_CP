@@ -1,0 +1,40 @@
+{
+  "groups": [
+    {
+      "name": "hiring",
+      "type": "com.example.hiring.config.HiringProperties",
+      "sourceType": "com.example.hiring.config.HiringProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "hiring.email",
+      "type": "java.lang.String",
+      "sourceType": "com.example.hiring.config.HiringProperties"
+    },
+    {
+      "name": "hiring.final-query-override",
+      "type": "java.lang.String",
+      "description": "If provided, this finalQuery will be used instead of computed one.",
+      "sourceType": "com.example.hiring.config.HiringProperties"
+    },
+    {
+      "name": "hiring.name",
+      "type": "java.lang.String",
+      "sourceType": "com.example.hiring.config.HiringProperties"
+    },
+    {
+      "name": "hiring.persist-path",
+      "type": "java.lang.String",
+      "description": "Persist solution locally to this path (optional). Defaults to target\/solution.json",
+      "sourceType": "com.example.hiring.config.HiringProperties",
+      "defaultValue": "target\/solution.json"
+    },
+    {
+      "name": "hiring.reg-no",
+      "type": "java.lang.String",
+      "sourceType": "com.example.hiring.config.HiringProperties"
+    }
+  ],
+  "hints": []
+}

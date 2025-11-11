@@ -1,0 +1,11 @@
+com\example\hiring\http\HttpClientConfig.class
+com\example\hiring\service\WebhookService.class
+com\example\hiring\http\ApiModels$GenerateWebhookResponse.class
+com\example\hiring\Application.class
+com\example\hiring\http\ApiModels.class
+com\example\hiring\startup\StartupRunner.class
+com\example\hiring\http\ApiModels$SubmitSolutionRequest.class
+com\example\hiring\service\SqlSolutionService.class
+com\example\hiring\config\HiringProperties.class
+com\example\hiring\http\ApiModels$GenerateWebhookRequest.class
+META-INF\spring-configuration-metadata.json
